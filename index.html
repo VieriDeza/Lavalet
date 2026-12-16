@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="Demostraci&oacute;n comercial no oficial del sitio web de Lavalet, marca vitivin&iacute;cola de Cascas, La Libertad, Per&uacute;." />
+    <meta name="theme-color" content="#111111" />
+    <title>Lavalet | Cascas, La Libertad</title>
+    <link rel="icon" type="image/jpeg" href="/images/brand/logo.jpg" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" data-header>
+      <div class="site-header__inner container">
+        <a class="brand" href="#/" aria-label="Lavalet, ir al inicio">
+          <img class="brand__logo" src="images/brand/logo-header.png" alt="Lavalet" />
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir men&uacute;" data-nav-toggle>
+          <svg class="nav-toggle__open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          <svg class="nav-toggle__close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+        </button>
+
+        <a class="mobile-cart" data-open-cart href="#/carrito" aria-label="Mi pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 7h14l2 14H3L5 7Z M9 8V5a3 3 0 0 1 6 0v3"/></svg><span data-cart-count>0</span></a>
+        <nav class="nav" id="primary-nav" aria-label="Principal" data-nav>
+          <ul class="nav__list">
+            <li><a class="nav__link" href="#/" data-nav-key="home">Inicio</a></li>
+            <li><a class="nav__link" href="#/?seccion=lavalet">Lavalet</a></li>
+            <li><a class="nav__link" href="#/?seccion=experiencia">Experiencia</a></li>
+          </ul>
+          <a class="btn btn--primary btn--small" href="#/catalogo" data-nav-key="catalog">Ver cat&aacute;logo</a>
+          <a class="cart-nav" data-open-cart href="#/carrito" data-nav-key="cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 7h14l2 14H3L5 7Z M9 8V5a3 3 0 0 1 6 0v3"/></svg> Mi pedido <span data-cart-count>0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" tabindex="-1"></main>
+
+    <noscript>
+      <p style="padding:7rem 1.5rem 3rem;color:#F5F0E6;">Este sitio necesita JavaScript para mostrar su contenido.</p>
+    </noscript>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__top">
+          <div class="site-footer__brand">
+            <a class="brand brand--footer" href="#/" aria-label="Lavalet, ir al inicio">
+              <img class="brand__logo" src="images/brand/logo-header.png" alt="Lavalet" loading="lazy" />
+            </a>
+            <p class="site-footer__place">
+              <i data-lucide="map-pin"></i>
+              <span data-site="location">Cascas, La Libertad, Per&uacute;</span>
+            </p>
+          </div>
+          <nav class="site-footer__nav" aria-label="Pie de p&aacute;gina">
+            <ul>
+              <li><a href="#/">Inicio</a></li>
+              <li><a href="#/?seccion=lavalet">Lavalet</a></li>
+              <li><a href="#/catalogo">Cat&aacute;logo</a></li><li><a href="#/" data-customer-tool="favorites">Favoritos</a></li><li><a href="#/" data-customer-tool="help">Consultas</a></li>
+              <li><a href="#/?seccion=experiencia">Experiencia</a></li>
+            </ul>
+          </nav>
+          <ul class="site-footer__social" data-social hidden></ul>
+        </div>
+        <div class="site-footer__bottom">
+          <p>Desarrollado por Vieri Deza.</p><p>Tomar bebidas alcohólicas en exceso es dañino.</p>
+          <p data-site="status">Demostraci&oacute;n comercial no oficial</p>
+          <button class="to-top" type="button" data-to-top>Volver arriba <i data-lucide="arrow-up"></i></button>
+        </div>
+      </div>
+    </footer>
+<button type="button" class="v6-help" data-customer-tool="help" aria-label="Asistente de consultas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 11a8 8 0 0 1-8 8H5l-2 2v-8a8 8 0 0 1 8-8h2a8 8 0 0 1 8 6Z"/><path d="M8 12h.01M12 12h.01M16 12h.01" stroke-linecap="round" stroke-width="2.8"/></svg><span>¿Te ayudamos?<small>Asistente Lavalet</small></span></button>
+
+    <template id="tpl-home">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero__media" aria-hidden="true"><div class="bottle-halo"></div><div class="bottle-word">LAVALET</div><div class="bottle-stage"><div class="bottle-scroll"><div class="bottle-float"><img class="bottle-cutout" data-asset="images/story/botella-pura-sangre.webp" alt="" fetchpriority="high" width="368" height="1404" /></div></div><div class="bottle-shadow"></div></div><span class="bottle-caption">PURA SANGRE · SELECCIÓN ESPECIAL</span></div>
+        <div class="container hero__content">
+          <p class="eyebrow eyebrow--light" data-hero="item">Cascas &middot; La Libertad &middot; Per&uacute;</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="line"><span class="line__inner" data-hero="line">El sabor de</span></span>
+            <span class="line"><span class="line__inner" data-hero="line"><em>nuestra tierra.</em></span></span>
+          </h1>
+          <p class="hero__lead" data-hero="item">Más de veinte años de tradición vitivinícola familiar.</p>
+          <div class="hero__actions" data-hero="item">
+            <a class="btn btn--primary" href="#/catalogo">Explorar productos <i data-lucide="arrow-right"></i></a>
+            <a class="btn btn--ghost" href="#/?seccion=lavalet">Conocer Lavalet</a>
+          </div>
+        </div>
+
+        <a class="hero__scroll" href="#/?seccion=lavalet" aria-label="Desplazarse a la presentaci&oacute;n">
+          <span>Desliza</span>
+          <i data-lucide="arrow-down"></i>
+        </a>
+      </section>
+
+      <section class="section section--ivory about" id="lavalet" aria-labelledby="about-title">
+        <div class="container story-grid">
+          <div class="story-copy"><p class="eyebrow" data-reveal>Nuestro origen · Cascas</p><h2 class="section__title" id="about-title" data-reveal>Una historia que nace en la tierra.</h2><p class="lead" data-reveal>Agroindustrias Lavalet nació como un sueño familiar, impulsado por el esfuerzo y el amor por la tradición vitivinícola local.</p><p data-reveal>Con más de veinte años de trayectoria, la bodega reúne vinos artesanales, macerados, zumos y mermeladas de uva. Sus registros comerciales se remontan a diciembre de 2005 y su constitución formal a noviembre de 2019.</p><div class="story-dates" data-reveal><div><strong>2005</strong><span>Registros comerciales</span></div><div><strong>2019</strong><span>Constitución formal</span></div></div></div>
+          <figure class="story-photo"><img data-asset="images/story/tradicion.webp" alt="Botella de Lavalet presentada entre las vides" loading="lazy" width="1100" height="1376" /></figure>
+        </div>
+      </section>
+      <section class="origin-panorama" aria-label="Paisaje vitivinícola"><img data-asset="images/story/vinas-paisaje.webp" alt="Hileras de vides con racimos y montañas" loading="lazy"/><div class="container"><p class="eyebrow">Cascas · La Libertad</p><h2>Entre vides y montañas.</h2></div></section>
+      <section class="signature" aria-labelledby="signature-title"><div class="container signature-grid"><figure class="signature-media"><img data-asset="images/story/pura-sangre.webp" alt="Pura Sangre Lavalet junto a una copa" loading="lazy" /></figure><div class="signature-copy"><p class="eyebrow" data-reveal>Selección especial</p><h2 id="signature-title" data-reveal>Pura<br/><em>Sangre</em></h2><p data-reveal>Conoce la presentación de esta selección de Lavalet y explora su ficha en el catálogo.</p><a class="btn btn--primary" href="#/producto/005">Descubrir Pura Sangre</a></div></div></section>
+      <section class="section section--dark products" id="productos" aria-labelledby="products-title">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <p class="eyebrow" data-reveal>Colecci&oacute;n</p>
+              <h2 class="section__title" id="products-title" data-reveal>Productos destacados</h2>
+            </div>
+            <p class="section__note" data-reveal>Una muestra de la colecci&oacute;n Lavalet.</p>
+          </div>
+          <div class="product-grid" data-featured-products></div>
+          <div class="section__cta">
+            <a class="btn btn--primary" href="#/catalogo">Explorar cat&aacute;logo completo <i data-lucide="arrow-right"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--ivory film-section" aria-labelledby="film-title"><div class="container"><p class="eyebrow" data-reveal>En movimiento</p><h2 class="section__title" id="film-title" data-reveal>La colección, de cerca.</h2><div class="film-grid">
+<article class="film-card"><video controls playsinline preload="none" data-asset="videos/blanco.mp4" data-poster="images/story/poster-blanco.webp" aria-label="Vino blanco"></video><h3>Vino blanco</h3><a class="link-arrow" href="#/producto/002">Explorar colección <i data-lucide="arrow-right"></i></a></article><article class="film-card"><video controls playsinline preload="none" data-asset="videos/pura-sangre.mp4" data-poster="images/story/poster-pura-sangre.webp" aria-label="Pura Sangre"></video><h3>Pura Sangre</h3><a class="link-arrow" href="#/producto/005">Explorar colección <i data-lucide="arrow-right"></i></a></article><article class="film-card"><video controls playsinline preload="none" data-asset="videos/afrutados.mp4" data-poster="images/story/poster-afrutados.webp" aria-label="Afrutados"></video><h3>Afrutados</h3><a class="link-arrow" href="#/catalogo?cat=fruity">Explorar colección <i data-lucide="arrow-right"></i></a></article></div></div></section>
+      <section class="section v6-services"><div class="container"><p class="eyebrow">A tu medida</p><h2 class="section__title">Descubre más de Lavalet.</h2><p class="v6-intro">Cuatro maneras de vivir la experiencia Lavalet.</p><div class="v6-service-grid"><button type="button" data-customer-tool="quiz"><img data-asset="images/story/poster-blanco.webp" alt="" loading="lazy"><div class="v6-service-copy"><span>01 / COLECCIÓN</span><strong>Encuentra tu vino ideal</strong><small>Una selección a tu medida</small><b aria-hidden="true">↗</b></div></button><button type="button" data-customer-tool="visit"><img data-asset="images/story/vinas-paisaje.webp" alt="" loading="lazy"><div class="v6-service-copy"><span>02 / EXPERIENCIA</span><strong>Planifica tu visita</strong><small>Descubre el origen</small><b aria-hidden="true">↗</b></div></button><button type="button" data-customer-tool="trade"><img data-asset="images/story/poster-afrutados.webp" alt="" loading="lazy"><div class="v6-service-copy"><span>03 / VENTAS POR MAYOR</span><strong>Compras por mayor</strong><small>Cajas y consultas por galones</small><b aria-hidden="true">↗</b></div></button><button type="button" data-customer-tool="favorites"><img data-asset="images/story/pura-sangre.webp" alt="" loading="lazy"><div class="v6-service-copy"><span>04 / TU SELECCIÓN</span><strong>Mis favoritos</strong><small>Tu colección personal</small><b aria-hidden="true">↗</b></div></button></div><p class="v6-disclaimer">Precios referenciales de la demo. Consulta disponibilidad y condiciones con Lavalet.</p></div></section>
+      <section class="section section--burgundy experience" id="experiencia" aria-labelledby="experience-title"><div class="container story-grid"><div class="story-copy"><p class="eyebrow" data-reveal>Visitas y catas</p><h2 class="section__title" id="experience-title" data-reveal>Conoce Cascas<br/><em>desde el viñedo.</em></h2><p class="lead" data-reveal>Descubre la tradición vitivinícola de Lavalet y consulta por sus visitas y degustaciones.</p><p>Las Palmeras 220, Cascas, La Libertad, Perú.</p><a class="btn btn--primary" href="https://wa.me/51997151853?text=Hola%2C%20quisiera%20consultar%20por%20las%20visitas%20y%20catas%20de%20Lavalet." target="_blank" rel="noopener noreferrer" data-whatsapp="Hola, quisiera consultar por las visitas y catas de Lavalet." data-customer-tool="visit">Planificar mi visita</a></div><video class="harvest-film" controls playsinline preload="none" data-asset="videos/vendimia.mp4" data-poster="images/story/poster-vendimia.webp" aria-label="Cosecha en el viñedo"></video></div><div class="container vineyard-gallery"><img data-asset="images/story/visita.webp" alt="Personas recorriendo el viñedo" loading="lazy"/><img data-asset="images/story/racimos.webp" alt="Racimos de uva en el viñedo" loading="lazy"/><img data-asset="images/story/vinedo.webp" alt="Personas observando las uvas entre las vides" loading="lazy"/></div><div class="container location-section" id="ubicacion"><div class="location-copy"><p class="eyebrow">Encuéntranos</p><h2>Visita Lavalet</h2><p>Las Palmeras 220<br>Cascas, La Libertad, Perú</p><a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Agroindustrias%20Lavalet%20SAC%2C%20Cascas%2C%20Per%C3%BA" target="_blank" rel="noopener noreferrer">Cómo llegar</a></div><iframe title="Ubicación de Agroindustrias Lavalet en Google Maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1977.9240679871011!2d-78.82170576156652!3d-7.482016198132412!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91b285006f94659f%3A0x1d678c924b72d436!2sAgroindustrias%20Lavalet%20sac!5e0!3m2!1ses-419!2spe!4v1797375721255!5m2!1ses-419!2spe" width="600" height="450" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="container visit-gallery"><h3>Del viñedo a la bodega</h3><div class="visit-grid"><figure><img data-asset="images/story/visita-grupo.webp" alt="Grupo de estudiantes recorriendo las vides" loading="lazy"/><figcaption>Recorridos por el viñedo</figcaption></figure><figure><img data-asset="images/story/elaboracion.webp" alt="Visitantes observando los depósitos de elaboración" loading="lazy"/><figcaption>Conoce las instalaciones</figcaption></figure><figure><img data-asset="images/story/degustacion-grupo.webp" alt="Grupo de visitantes en la sala de Lavalet" loading="lazy"/><figcaption>Visitas en grupo</figcaption></figure></div></div></section>
+    </template>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+:root {
+  --c-black: #111111;
+  --c-burgundy: #591D2D;
+  --c-ivory: #F5F0E6;
+  --c-gold: #B79A62;
+  --c-white: #FFFFFF;
+
+  --font-display: 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  --container: 76rem;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --header-h: 5rem;
+  --section-y: clamp(4rem, 9vw, 7.5rem);
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+
+  /* Ajustes de encuadre segun las fotografias reales */
+  --hero-object-position: 62% 50%;
+  --hero-object-position-mobile: 50% 35%;
+  --card-ratio: 4 / 5;
+  --detail-ratio: 4 / 5;
+  --media-bg: #F5F0E6;
+}

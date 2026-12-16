@@ -1,0 +1,19 @@
+@import './fonts.css';
+@import './tokens.css';
+@import './base.css';
+@import './layout.css';
+@import './components.css';
+@import './catalog.css';
+@import './cart.css';
+@import './cart-premium.css';
+@import './editorial.css';
+@import './customer-tools.css';
+
+/* Cart removal: consistent, touch-friendly icon action. */
+.premium-controls{gap:.65rem;flex-wrap:nowrap}
+.premium-controls .premium-remove{display:inline-grid;place-items:center;flex:0 0 44px;width:44px;height:44px;min-height:44px;margin-inline-start:auto;padding:0;border:1px solid #d4c7b8;border-radius:50%;background:transparent;color:#591d2d;text-decoration:none;transition:background .18s,color .18s,border-color .18s}
+.premium-controls .premium-remove svg{width:19px;height:19px;display:block;pointer-events:none}
+.premium-controls .premium-remove:hover{background:#591d2d;color:#fff;border-color:#591d2d}
+.premium-controls .premium-remove:focus-visible{outline:2px solid #591d2d;outline-offset:3px}
+@media(max-width:360px){.premium-controls{flex-wrap:wrap}.premium-controls .premium-remove{margin-inline-start:0}}
+@media(prefers-reduced-motion:reduce){.premium-controls .premium-remove{transition:none}}

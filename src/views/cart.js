@@ -1,0 +1,23 @@
+import { h, icon } from '../utils/dom.js';
+import { rows,count,setQuantity } from '../modules/cart.js';
+import { renderIcons } from '../modules/icons.js';
+import { productImageUrl } from '../utils/assets.js';
+import { whatsappUrl } from '../utils/whatsapp.js';
+import { siteConfig } from '../config/site.js';
+export function mount(root) {
+ const money=n=>`S/ ${n.toFixed(2)}`; const amount=()=>rows().reduce((sum,r)=>sum+r.product.price*r.quantity,0); const estimated=h('strong');
+ const list=h('div',{class:'premium-list'}), total=h('strong',{role:'status'}), kinds=h('strong');
+ const name=h('input',{required:true,maxlength:80,autocomplete:'name',placeholder:'Tu nombre'});
+ const city=h('input',{required:true,maxlength:80,autocomplete:'address-level2',placeholder:'Ciudad de destino'});
+ const delivery=h('select',{},...['Coordinar entrega','Consultar recojo en bodega','Consultar envío a otra ciudad'].map(x=>h('option',{},x)));
+ const status=h('p',{role:'status',class:'cart-note'});
+ const prepare=h('button',{type:'submit',class:'cart-add'},'Solicitar por WhatsApp →');
+ const form=h('form',{class:'premium-summary',onSubmit:e=>{e.preventDefault();name.value=name.value.trim();city.value=city.value.trim();if(!count()||!form.reportValidity())return;
+ const bottles=n=>`${n} ${n===1?'botella':'botellas'}`;
+ const message=['¡Hola, equipo Lavalet!','Me gustaría consultar por el siguiente pedido:','','*Mi selección*',...rows().map(r=>`- ${r.product.name}: ${bottles(r.quantity)} x ${money(r.product.price)} = ${money(r.quantity*r.product.price)}`),'',`*Total:* ${bottles(count())}`,`*Total referencial:* ${money(amount())}`,'','*Datos de entrega*',`Nombre: ${name.value}`,`Ciudad: ${city.value}`,`Modalidad: ${delivery.value}`,'','¿Podrían confirmarme los precios, disponibilidad y opciones de entrega? ¡Muchas gracias!'].join('\n');
+ const number=siteConfig.contact.whatsappNumber;if(!/^\d{8,15}$/.test(number||'')){status.textContent='El contacto no está configurado.';return;}window.location.assign(whatsappUrl(message));}},
+ h('p',{class:'premium-kicker'},'TU SOLICITUD'),h('h2',{},'Resumen del pedido'),h('div',{class:'premium-total'},h('span',{},'Productos'),kinds),h('div',{class:'premium-total'},h('span',{},'Total de botellas'),total),h('div',{class:'premium-total'},h('span',{},'Total referencial'),estimated),h('hr'),h('label',{},'Nombre',name),h('label',{},'Ciudad',city),h('label',{},'Modalidad de entrega',delivery),prepare,status,h('p',{class:'cart-note'},'Se abrirá WhatsApp con tu solicitud. Confirma el envío allí. No se realiza ningún cobro.'));
+ function refresh(){const active=document.activeElement?.dataset.cartFocus;list.replaceChildren(...rows().map(({product,quantity})=>h('article',{class:'premium-item'},h('a',{href:`#/producto/${product.id}`},h('img',{src:productImageUrl(product.image),alt:product.name})),h('div',{class:'premium-item-info'},h('p',{class:'premium-kicker'},product.category),h('a',{class:'premium-name',href:`#/producto/${product.id}`},product.name),h('p',{class:'v6-price'},money(product.price*quantity)),h('div',{class:'premium-controls'},h('div',{class:'premium-step'},h('button',{type:'button','data-cart-focus':product.id+'minus','aria-label':'Reducir '+product.name,disabled:quantity===1,onClick:()=>setQuantity(product.id,quantity-1)},'−'),h('span',{},String(quantity)),h('button',{type:'button','data-cart-focus':product.id+'plus','aria-label':'Aumentar '+product.name,disabled:quantity===99,onClick:()=>setQuantity(product.id,quantity+1)},'+')),h('button',{type:'button',class:'premium-remove','aria-label':'Eliminar '+product.name,title:'Eliminar '+product.name,onClick:()=>setQuantity(product.id,0)},icon('trash-2')))))));renderIcons(list);if(!count())list.append(h('div',{class:'premium-empty'},h('p',{},'Tu selección está vacía.'),h('a',{class:'cart-add',href:'#/catalogo'},'Explorar el catálogo')));form.hidden=!count();total.textContent=String(count());estimated.textContent=money(amount());kinds.textContent=String(rows().length);prepare.disabled=!count();if(active)[...list.querySelectorAll('[data-cart-focus]')].find(x=>x.dataset.cartFocus===active)?.focus();}
+ root.append(h('section',{class:'cart-page premium-cart'},h('div',{class:'container'},h('a',{class:'premium-back',href:'#/catalogo'},'← Seguir explorando'),h('p',{class:'premium-kicker'},'COLECCIÓN LAVALET'),h('h1',{},'Mi selección'),h('p',{class:'premium-intro'},'Elige tus favoritos y coordina tu pedido con Lavalet.'),h('div',{class:'premium-grid'},list,form))));
+ window.addEventListener('lavalet-cart-change',refresh);refresh();return {title:'Mi selección',destroy(){window.removeEventListener('lavalet-cart-change',refresh);}};
+}
